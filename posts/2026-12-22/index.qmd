@@ -1,6 +1,6 @@
 ---
-date: 2026-12-21
-title: 'Daily Update – Dec 21, 2026'
+date: 2026-12-22
+title: 'Daily Update – Dec 22, 2026'
 author: 'Afromation Digital'
 image: thumbnail.jpg
 format: 
@@ -16,9 +16,7 @@ categories:
     - 'daily feed'
 
 ---
-
-'D-Nice Takes Tupac’s Weed To Protect Him | One54 Africa Podcast; TRAUMA LOWERS ECONOMIC SELF-ESTEEM; YOU&#39;RE MAKING EXTRA MONEY WITH NOTHING TO SHOW FOR IT #socialproofpodcast; The Christmas Holiday BEGGING Has Begun Single Baby Mama CRASHES Out; Time Is a Relationship, Not Money #shorts'
-
+'Women Want Men To Buy Them Things That They Can&#39;t Buy Themselves I CLUB SHAY SHAY; Shump Thinks He Could Have Guarded Gil..😭; Trevor Noah Escaped From Being Beat Up | One54 Africa Podcast; Modern Women Are LONELY &amp;  They Hate It; Who Is  Jared Taylor &amp; What Is Racial Realism? | OTSOG Tuesday Night Live'
 
 ```{r}
 
@@ -38,7 +36,7 @@ videos_tbl <- read_csv('videos_tbl.csv') |>
 videos_joined <- videos_tbl |> 
     select(publishedAt,title, description, embeds, 
            channelId, category) |> 
-    filter(publishedAt >= lubridate::ymd('2026-12-21')-1)
+    filter(publishedAt >= lubridate::ymd('2026-12-22')-1)
 
 videos <- videos_joined |>  
     split(videos_joined$category) 
@@ -48,9 +46,7 @@ headings <- names(videos)
 
 ```
 
-
-##  Dec 21, 2026
-
+##  Dec 22, 2026
 
 ```{r, results='asis'}
 #| warning: false
