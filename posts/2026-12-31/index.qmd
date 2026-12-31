@@ -1,6 +1,6 @@
 ---
-date: 2026-12-30
-title: 'Daily Update – Dec 30, 2026'
+date: 2026-12-31
+title: 'Daily Update – Dec 31, 2026'
 author: 'Afromation Digital'
 image: thumbnail.jpg
 format: 
@@ -16,9 +16,7 @@ categories:
     - 'daily feed'
 
 ---
-
-'Brandon Tatum Get&#39;s His Negro Wake Up Call? | OTSOG New Years Eve Live; Ryan Clark breaks down Denver D in fire zone and Josh Allen’s game winning touchdown to DJ Moore; 6 Types of Content Creators Who Will Dominate 2027 (Which One Are You?); TRUMP CUBA BACKLASH, JON OSSOFF MONEY, HEGSETH AMERICA PLAN, MTG DEMAND, MEYER LANSKY TIES; Why Pan-Africans Stand With the Cuban People.'
-
+'Friends Inspired By Living Single | One54 Africa Podcast; Lebron James HUMILIATED By WIFE Savannah James In Interview?!; Bukele Supports Trump&#39;s Attack on Cuba... He Will NEVER Be A &quot;Friend&quot; of Haiti; The Untold Story Behind Welfare Rules; Jensen Huang Owns Just 3% of NVIDIA—Why?'
 
 ```{r}
 
@@ -38,7 +36,7 @@ videos_tbl <- read_csv('videos_tbl.csv') |>
 videos_joined <- videos_tbl |> 
     select(publishedAt,title, description, embeds, 
            channelId, category) |> 
-    filter(publishedAt >= lubridate::ymd('2026-12-30')-1)
+    filter(publishedAt >= lubridate::ymd('2026-12-31')-1)
 
 videos <- videos_joined |>  
     split(videos_joined$category) 
@@ -48,9 +46,7 @@ headings <- names(videos)
 
 ```
 
-
-##  Dec 30, 2026
-
+##  Dec 31, 2026
 
 ```{r, results='asis'}
 #| warning: false
